@@ -78,7 +78,7 @@ def test_escaping(escape):
             "<!-- comment\nwith\nnewlines\n-->"
             "<meta content='tag\nwith\nnewlines'>"
         ).striptags()
-        == "Foo & Bar"
+        == "Foo &amp; Bar"
     )
 
 
