@@ -194,7 +194,7 @@ class Markup(str):
 
         # collapse spaces
         value = " ".join(value.split())
-        return value
+        return self.__class__(value).unescape()
 
     @classmethod
     def escape(cls, s: t.Any) -> "te.Self":

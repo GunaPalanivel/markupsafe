@@ -78,7 +78,7 @@ def test_escaping(escape):
             "<!-- comment\nwith\nnewlines\n-->"
             "<meta content='tag\nwith\nnewlines'>"
         ).striptags()
-        == "Foo &amp; Bar"
+        == "Foo & Bar"
     )
 
 
@@ -199,3 +199,7 @@ def test_soft_str(soft_str):
     assert type(soft_str("")) is str
     assert type(soft_str(Markup())) is Markup
     assert type(soft_str(15)) is str
+
+
+def test_plain_text_customer_name_entity():
+    assert Markup("Stone &amp; Co").striptags() == "Stone & Co"
