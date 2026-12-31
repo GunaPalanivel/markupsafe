@@ -76,7 +76,7 @@ def test_escaping(escape):
             "<!-- inner comment about <em> -->"
             "</em>"
         ).striptags()
-        != "unrelated"
+        == "Foo & Bar"
     )
 
 
