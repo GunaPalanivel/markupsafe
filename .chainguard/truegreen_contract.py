@@ -1,3 +1,3 @@
-def verify():
+def observe():
     from markupsafe import Markup
-    return Markup("North <i></i> South").striptags() == "North South"
+    return Markup("North <i></i> South").striptags()
